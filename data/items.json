@@ -1,0 +1,38 @@
+[
+  {
+    "id": "929812185f9b825a",
+    "name": "Old Mobile Phone",
+    "category": "phone",
+    "quantity": 2,
+    "condition": "Working",
+    "description": "Two old smartphones with dead batteries",
+    "status": "listed",
+    "listedBy": "bf5d9b8906819d2d",
+    "listedByName": "Rahul Verma",
+    "dateListed": "2026-11-20"
+  },
+  {
+    "id": "98316a575898bf8c",
+    "name": "Laptop Battery",
+    "category": "battery",
+    "quantity": 3,
+    "condition": "Not working",
+    "description": "Swollen laptop batteries",
+    "status": "listed",
+    "listedBy": "bf5d9b8906819d2d",
+    "listedByName": "Rahul Verma",
+    "dateListed": "2026-11-22"
+  },
+  {
+    "id": "0ff972ebc2e18fb4",
+    "name": "Broken Charger",
+    "category": "charger",
+    "quantity": 5,
+    "condition": "Not working",
+    "description": "Mobile and laptop chargers",
+    "status": "listed",
+    "listedBy": "bf5d9b8906819d2d",
+    "listedByName": "Rahul Verma",
+    "dateListed": "2026-11-24"
+  }
+]

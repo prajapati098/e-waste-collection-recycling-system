@@ -1,0 +1,29 @@
+[
+  {
+    "id": "d644e505d7cf7f80",
+    "name": "Admin",
+    "email": "admin@ewaste.in",
+    "password": "$2a$10$8Ak14xKAhalPHECXvKHk8uUQu1lER32EYk7zXifExMgwBTALujnSe",
+    "role": "admin",
+    "phone": "9876543210",
+    "address": "Lucknow"
+  },
+  {
+    "id": "bf5d9b8906819d2d",
+    "name": "Rahul Verma",
+    "email": "resident@example.com",
+    "password": "$2a$10$soegz0zpBCwIAExv5rA0reuETG4FiMq9/t6ip6fm0B2h/6fQpUTGy",
+    "role": "resident",
+    "phone": "9876500001",
+    "address": "Gomti Nagar, Lucknow"
+  },
+  {
+    "id": "1a60c33ea29b562b",
+    "name": "Suresh Kumar",
+    "email": "collector@example.com",
+    "password": "$2a$10$QabmtKpjXtOS6MmfNKIxw.66HT8NSGWb2TmTc4nh0T8xwzuMi9QLi",
+    "role": "collector",
+    "phone": "9876500002",
+    "address": "Aliganj, Lucknow"
+  }
+]
