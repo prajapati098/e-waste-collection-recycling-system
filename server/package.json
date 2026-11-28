@@ -1,0 +1,1 @@
+{"dependencies":{"bcryptjs":"^2.4.3","express":"^4.21.2"},"description":"Back end of the E-Waste Collection & Recycling System (Node.js + Express REST API)","main":"server.js","name":"e-waste-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
